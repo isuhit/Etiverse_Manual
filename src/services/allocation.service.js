@@ -192,7 +192,7 @@ const collectManual = async (allocationId, userId) => {
     const updatedCollection = await Allocation.findOneAndUpdate(
       {
         _id: allocationId,
-        collectionStatus: "NOT COLLECTED"
+        collectionStatus: "NOT_COLLECTED"
       },
       {
         collectionStatus: "COLLECTED",
